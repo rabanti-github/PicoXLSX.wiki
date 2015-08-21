@@ -1,0 +1,29 @@
+**Q:** Is PicoXLSX free?<br>
+**A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications.<br>
+
+**Q:** Does PicoXLSX need an installation of Excel or other libraries to create XLSX files?<br>
+**A:** No, only the assembly WindowsBase is needed, if you want to compile the library by yourself. But there are no further requirements out of the box.<br>
+
+**Q:** Can PicoXLSX also read Excel files?<br>
+**A:** No, is is a write-only library. Its main purpose is to provide an easy way to export things to an Excel file.<br>
+
+**Q:** Can PicoXLSX also create charts or other elements like shapes or text fields?<br>
+**A:** No, only worksheets with cell values are supported.<br>
+
+**Q:** Which data types are supported for the cells?<br>
+**A:** Strings (text), numeric types (integer, double, float), boolean, DateTime and formulas as strings.<br>
+
+**Q:** Can cells be formated?<br>
+**A:** Not yet. But t is planned to add support for own styles or basic formatting like bold, italic, and some colors.<br>
+
+**Q:** Are Unicode characters as cell value supported?<br>
+**A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters.<br>
+
+**Q:** Is it possible to create more than one worksheet in one workbook?<br>
+**A:** Yes, there is no limitation, except the memory of your system.<br>
+
+**Q:** Can PicoXLSX also be used for Windows RT, Windows Phone or Mono?<br>
+**A:** Windows RT systems do not support WindowsBase, respectively System.IO.Packaging at the moment. Therefore it is most likely not possible to use PicoXLSX on these platforms. Mono may work with minor changes since System.IO.Packaging seems to be implemented.<br>
+
+**Q:** Is it possible to use the standard Excel formulas?<br>
+**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or more easy yet, when opening an excel file with the desired formaula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
