@@ -14,7 +14,7 @@
 **A:** Strings (text), numeric types (integer, double, float), boolean, DateTime and formulas as strings.<br>
 
 **Q:** Can cells be formated?<br>
-**A:** Not yet. But t is planned to add support for own styles or basic formatting like bold, italic, and some colors.<br>
+**A:** Yes. Syling is supported but not fully tested yet. But basic styles like bold text, cell borders, text alignment, number formats and background colors are implemented and tested.<br>
 
 **Q:** Are Unicode characters as cell value supported?<br>
 **A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters.<br>
