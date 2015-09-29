@@ -16,7 +16,7 @@ The only requirement to compile the library besides .NET is the assembly **Windo
 ## As DLL
 Simply place the PicoXLSX DLL into your .NET project and make a reference (in VS or SharpDevelop) to it
 ## As source files
-Place all .CS files from the PicoXLSX source folder into your project. You can place them into a sub-folder if you wish. The files contains definitions for workbooks, worksheets, cells, low level methods and exceptions.
+Place all .CS files from the PicoXLSX source folder into your project. You can place them into a sub-folder if you wish. The files contains definitions for workbooks, worksheets, cells, styles, meta-data, low level methods and exceptions.
 
 # Usage
 The [Demo project](https://github.com/rabanti-github/PicoXLSX/tree/master/Demo) contains three simple use cases. You can find also the full documentation in the [Documentation-Folder](https://github.com/rabanti-github/PicoXLSX/tree/master/Documentation) or as C# documentation in the .CS files.
