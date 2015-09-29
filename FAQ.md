@@ -14,7 +14,7 @@
 **A:** Strings (text), numeric types (integer, double, float), boolean, DateTime and formulas as strings.<br>
 
 **Q:** Can cells be formated?<br>
-**A:** Yes. Syling is supported but not fully tested yet. But basic styles like bold text, cell borders, text alignment, number formats and background colors are implemented and tested.<br>
+**A:** Yes. Styling is supported but not fully tested yet. But basic styles like bold text, cell borders, text alignment, number formats and background colors are implemented and tested.<br>
 
 **Q:** Are Unicode characters as cell value supported?<br>
 **A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters.<br>
@@ -26,4 +26,7 @@
 **A:** Windows RT systems do not support WindowsBase, respectively System.IO.Packaging at the moment. Therefore it is most likely not possible to use PicoXLSX on these platforms. Mono may work with minor changes since System.IO.Packaging seems to be implemented.<br>
 
 **Q:** Is it possible to use the standard Excel formulas?<br>
-**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or more easy yet, when opening an excel file with the desired formaula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
+**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or more easy yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
+
+**Q:** What is the easiest way to use PicoXLSX?<br>
+**A:** You can use the precompiled library (PicoXLSX.dll) and add it to your project as reference. Or you can simply copy all classes from PicoXLSX to your project. You must additionally just reference the assembly WindowsBase. You will find this assembly most likely in the assembly browser of your IDE. Otherwise search after WindowsBase.dll on your computer. 
