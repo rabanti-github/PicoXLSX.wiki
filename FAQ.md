@@ -29,4 +29,10 @@
 **A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or more easy yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
 
 **Q:** What is the easiest way to use PicoXLSX?<br>
-**A:** You can use the precompiled library (PicoXLSX.dll) and add it to your project as reference. Or you can simply copy all classes from PicoXLSX to your project. You must additionally just reference the assembly WindowsBase. You will find this assembly most likely in the assembly browser of your IDE. Otherwise search after WindowsBase.dll on your computer. 
+**A:** You can use the precompiled library (PicoXLSX.dll) and add it to your project as reference. Or you can simply copy all classes from PicoXLSX to your project. You must additionally just reference the assembly WindowsBase. You will find this assembly most likely in the assembly browser of your IDE. Otherwise search after WindowsBase.dll on your computer.<br>
+
+**Q:** There is an error (unsupported) concerning the documentation project, when I clone the solution into a IDE. What is wrong?<br>
+**A:** You are missing the [Sandcastle Help File Builder (SHFB)](https://github.com/EWSoftware/SHFB). This Visual Studio package is needed to compile the documentation project of PicoXLSX. Install SHFB to get rid of this error or simply exclude the documentation project if you don't need it.<br>
+
+**Q:** When I include the classes of PicoXLSX into my project, many errors are emerging. The reference System.IO.Packaging seems also not to be valid. What is wrong?<br>
+**A:** You are missing the assembly WidowsBase. Please look at the [requirements](https://github.com/rabanti-github/PicoXLSX/wiki) to include this assembly.
