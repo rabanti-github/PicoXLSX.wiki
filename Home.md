@@ -1,7 +1,7 @@
 Welcome to the PicoXLSX wiki!
 
 # Introduction
-PicoXLSX is a small .NET library to create Microsfoft Excel files (XLSX for Office 2007 or newer) in an easy and native way. This means:
+PicoXLSX is a small .NET library to create Microsoft Excel files (XLSX for Office 2007 or newer) in an easy and native way. This means:
 
 * No need for an installation of Microsoft Office
 * No need for Office interop libraries
@@ -20,5 +20,5 @@ Simply place the PicoXLSX DLL into your .NET project and make a reference (in VS
 Place all .CS files from the PicoXLSX source folder into your project. You can place them into a sub-folder if you wish. The files contains definitions for workbooks, worksheets, cells, styles, meta-data, low level methods and exceptions.
 
 # Usage
-The [Demo project](https://github.com/rabanti-github/PicoXLSX/tree/master/Demo) contains five simple use cases. You can find also the full documentation in the [Documentation-Folder](https://github.com/rabanti-github/PicoXLSX/tree/master/Documentation) or as C# documentation in the .CS files.<br>
+The [Demo project](https://github.com/rabanti-github/PicoXLSX/tree/master/Demo) contains six simple use cases. You can find also the full documentation in the [Documentation-Folder](https://github.com/rabanti-github/PicoXLSX/tree/master/Documentation) or as C# documentation in the .CS files.<br>
 See also: [Getting started in the Wiki](https://github.com/rabanti-github/PicoXLSX/wiki/Getting-started)
