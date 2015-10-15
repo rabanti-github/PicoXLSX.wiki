@@ -13,7 +13,7 @@
 **Q:** Which data types are supported for the cells?<br>
 **A:** Strings (text), numeric types (integer, double, float), boolean, DateTime and formulas as strings.<br>
 
-**Q:** Can cells be formated?<br>
+**Q:** Can cells be formatted?<br>
 **A:** Yes. Styling is supported but not fully tested yet. But basic styles like bold text, cell borders, text alignment, number formats and background colors are implemented and tested.<br>
 
 **Q:** Are Unicode characters as cell value supported?<br>
