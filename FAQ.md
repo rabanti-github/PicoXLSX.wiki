@@ -1,6 +1,12 @@
 **Q:** Is PicoXLSX free?<br>
 **A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications.<br>
 
+**Q:** What is the purpose of the library?<br>
+**A:** The main purpose of PicoXlsx is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  can not carry formatting, formulas or more than one worksheet. The library requires an easy data export.<br>
+
+**Q:** Why 'Pico'?<br>
+**A:** PicoXLSX is designed as very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions may be implemented in other, 'bigger' libraries (like 'NanoXLSX') in the future<br>
+
 **Q:** Does PicoXLSX need an installation of Excel or other libraries to create XLSX files?<br>
 **A:** No, only the assembly WindowsBase is needed, if you want to compile the library by yourself. But there are no further requirements out of the box.<br>
 
