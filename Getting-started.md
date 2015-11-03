@@ -11,7 +11,7 @@ The new created worksheet will be the current worksheet. To set another workshee
 AddNextCell() adds values to a cell and sets the "cursor" to the next column (default) or row.<br>
 
 `workbook.CurrentWorksheet.AddCell("ABC", "A1");` or `workbook.CurrentWorksheet.AddCell(true, 0, 4);`<br>
-AddCell() adds values to the passed cell address. The address can be a string like "A1" or the column and row number (zero-based). In this case 0 is "A" and 4 is "4" &rarr; "A4".<br>
+AddCell() adds values to the passed cell address. The address can be a string like "A1" or the column and row number (zero-based). In this case 0 is "A" and 4 is "5" &rarr; "A5".<br>
 
 `workbook.CurrentWorksheet.AddCellRange(values, "A4:C4");` (values is a List<> of 3 values like strings etc.)<br>
 AddCellRange() adds a range of values to the passed cell range. The Range can be in the form "A4:C4" or as start address and end address.<br>
