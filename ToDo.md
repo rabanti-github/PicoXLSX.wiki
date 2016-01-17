@@ -5,8 +5,8 @@
 * Implementation of SharedStrings table to reduce the size of generated excel files
 * Adding more features like:
   * <strike>Joining of cells</strike> (OK, v1.2.0)
-  * Autofilter (<i>WIP</i>)
-  * Hidden cells (<i>WIP</i>)
+  * <strike>Autofilter</strike> (OK, v1.3.0)
+  * <strike>Hidden cells</strike> (OK, v1.3.0)
   * Selection of cells
   * Color of worksheet tab
   * Data validation
