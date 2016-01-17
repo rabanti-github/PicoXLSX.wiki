@@ -21,6 +21,7 @@ The mandatory files are:
 PicoXLSX uses the nomenclature of OOXML (most times) and defines classes based on the entities of OOXML.<br>
 Defined classes are:
 * **Cell**: Class representing a cell of a worksheet
+* **Column**: Class representing a column of a worksheet
 * **Metadata** (not in OOXML specs): Class representing the meta data of a workbook
 * **Style**: Class representing a Style with sub classes within a style sheet. An instance of this class is only a container for the different sub-classes. These sub-classes contains the actual styling information.
 * **Style.BasicStyles** (not in OOXML specs): Factory class with the most important predefined styles
@@ -37,5 +38,4 @@ Exceptions are (not defined in the specifications but used to handle errors):
 * **OutOfRangeException**: Class for exceptions regarding out-of-range incidents
 * **UndefinedStyleException**: Class for exceptions regarding undefined Styles
 * **UnknownWorksheetException**: Class for exceptions regarding an unknown worksheet (name not found)
-* **UnsupportedDataTypeException**: Class for exceptions regarding an unsupported data type
 * **WorksheetNameAlreadxExistsException**: Class for exceptions regarding an already existing worksheet (same name)
