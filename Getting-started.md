@@ -17,7 +17,7 @@ AddCell() adds values to the passed cell address. The address can be a string li
 AddCellRange() adds a range of values to the passed cell range. The Range can be in the form "A4:C4" or as start address and end address.<br>
 
 If using AddNextCell() you can jump to the next row or column with ` workbook.CurrentWorksheet.GoToNextRow();` or `workbook.CurrentWorksheet.GoToNextColumn();`<br>
-The direction for AddNextCell() can be set by `workbook.CurrentWorksheet.CurrentCellDirection = Worksheet.CellDirection.RowToRow;` or `orkbook.CurrentWorksheet.CurrentCellDirection = Worksheet.CellDirection.ColumnToColumn;`.<br>
+The direction for AddNextCell() can be set by `workbook.CurrentWorksheet.CurrentCellDirection = Worksheet.CellDirection.RowToRow;` or `workbook.CurrentWorksheet.CurrentCellDirection = Worksheet.CellDirection.ColumnToColumn;`.<br>
 
 #Using styles
 [TBD]<br>
