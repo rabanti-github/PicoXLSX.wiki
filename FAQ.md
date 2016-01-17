@@ -4,6 +4,9 @@
 **Q:** What is the purpose of the library?<br>
 **A:** The main purpose of PicoXLSX is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  can not carry formatting, formulas or more than one worksheet. The library requires an easy data export.<br>
 
+**Q:** Why should anyone use this library? Excel over Interop is not that hard and other solutions are also out there.<br>
+**A:** This library was created to provide an exporter for portable programs. And these programs shall also work if there is no Excel installed or only an outdated version of Office (e.g. industrial terminals, test VMs, thin clients). In this case Interop cannot be used. Other powerful libraries exists, yes. The benefit of PicoXLSX are the low requirements, the small physical library size and the easy usage (see demo programs). Plus, it is possible to compile the library into you program if you use the source files. No further DLLs are required besides the executable of the program.
+
 **Q:** Why 'Pico'?<br>
 **A:** PicoXLSX is designed as very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions may be implemented in other, 'bigger' libraries (like 'NanoXLSX') in the future.<br>
 
