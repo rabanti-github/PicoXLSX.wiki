@@ -13,7 +13,7 @@ PicoXLSX adds only the mandatory minimum of XML files to the XLSX file. If you c
 The mandatory files are:
 * **workbook.xml** (in folder \xl): This file defines some global parameters for the whole workbook.
 * **styles.xml** (in folder \xl): This file defines all styles within the worksheets.
-* **sheet<i>[n]</i>.xml** (in folder \xl\worksheets): Per worksheet is one single XML file defined. In each file are all cells and the contents defined. Microsoft Excel stores sometimes values in an external XML file called SharedStrings.xml. But this is not mandatory.
+* **sheet<i>[n]</i>.xml** (in folder \xl\worksheets): Per worksheet is one single XML file defined. In each file are all cells and the contents defined. Microsoft Excel stores string values in an external XML file called SharedStrings.xml. This is not mandatory (not implementd yet in PicoXLSX) but can reduce the file size significantly if many similar string values are stored in the worksheets.
 * **app.xml** (in folder \docProps): This file defines application specific meta-data. This file is only mandatory if meta-data is used.
 * **core.xml** (in folder \docProps): This file defines document specific meta-data like keywords, creator or creation date/time. This file defines application specific meta-data. This file is only mandatory if meta-data is used.
 
