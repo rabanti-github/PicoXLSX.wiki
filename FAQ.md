@@ -20,7 +20,7 @@
 **A:** No, only worksheets with cell values, formatting and several other options are supported.<br>
 
 **Q:** Which data types are supported for the cells?<br>
-**A:** Strings (text), numeric types (integer, double, float), boolean, DateTime and formulas as strings.<br>
+**A:** Strings (text), numeric types (integer, long, double, float), boolean, DateTime and formulas as strings.<br>
 
 **Q:** Can cells be formatted?<br>
 **A:** Yes. Styling is supported but not fully tested yet. But basic styles like bold text, cell borders, text alignment, number formats and background colors are implemented and tested.<br>
