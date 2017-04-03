@@ -2,11 +2,11 @@
 `Workbook workbook = new Workbook("test1.xlsx", "Sheet1");`<br>
 This is the most common constructor. You can define the filename and the name of the first worksheet. This worksheet will also be the current worksheet after creating the workbook.<br>
 
-#Creating an additional worksheet
+# Creating an additional worksheet
 `workbook.AddWorksheet("Sheet2");`<br>
 The new created worksheet will be the current worksheet. To set another worksheet as current sheet, use `workbook.SetCurrentWorksheet("Sheet1");`.<br>
 
-#Adding cells
+# Adding cells
 `workbook.CurrentWorksheet.AddNextCell("Test");` or `workbook.CurrentWorksheet.AddNextCell(22.589);` <br>
 AddNextCell() adds values to a cell and sets the "cursor" to the next column (default) or row.<br>
 
@@ -19,9 +19,9 @@ AddCellRange() adds a range of values to the passed cell range. The Range can be
 If using AddNextCell() you can jump to the next row or column with ` workbook.CurrentWorksheet.GoToNextRow();` or `workbook.CurrentWorksheet.GoToNextColumn();`<br>
 The direction for AddNextCell() can be set by `workbook.CurrentWorksheet.CurrentCellDirection = Worksheet.CellDirection.RowToRow;` or `workbook.CurrentWorksheet.CurrentCellDirection = Worksheet.CellDirection.ColumnToColumn;`.<br>
 
-#Using styles
+# Using styles
 [TBD]<br>
 
-#Saving the workbook
+# Saving the workbook
 `workbook.Save();` or `workbook.SaveAs(@"C:\temp\test2.xlsx"); `
 
