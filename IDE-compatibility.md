@@ -5,4 +5,4 @@ Please let me know if you compiled PicoXLSX successfully with other IDEs / versi
 | ------------- |:-------------:| -----:|
 | Microsoft Visual Studio 2013    | - | - |
 | Microsoft Visual Studio Community 2017    | - | - |
-| SharpDevelp 5.1     | Documentation | Sandcastle does not provide an SD addin.<br>3rd party addins are necessary. |
+| SharpDevelp 5.1     | Documentation | Sandcastle does not provide an SD addin. 3rd party addins are necessary. |
