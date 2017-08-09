@@ -1,4 +1,4 @@
-* Better documentation (Wiki)
+* Better documentation (Wiki) &rarr; <b>[API-Documentation](https://rabanti-github.github.io/PicoXLSX/)</b> provided.<br>
 * Test in other .NET versions
 * <strike>Upgrade to .NET 4.6 (currently 4.5; just a formal change as already running on 4.6 platform)</strike> (OK, v1.5.0)
 * Further testing of styling
