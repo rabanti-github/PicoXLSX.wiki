@@ -4,6 +4,9 @@
 **Q:** What is the purpose of the library?<br>
 **A:** The main purpose of PicoXLSX is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  can not carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
 
+**Q:** Is there more documentation than the Wiki and the Readme?<br>
+**A:** Please see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/PicoXLSX/](https://rabanti-github.github.io/PicoXLSX/) for more deatils.<br>
+
 **Q:** Why should anyone use this library? Excel over Interop is not that hard and other solutions are also out there.<br>
 **A:** This library was created to provide an exporter for portable programs. And these programs shall also work if there is no Excel installed or only an outdated version of Office (e.g. industrial terminals, test VMs, thin clients). In this case Interop often cannot be used. Other powerful libraries exists, yes. The benefit of PicoXLSX are the low requirements, the small physical library size and the easy usage (see demo programs). Plus, it is possible to compile the library into you program if you use the source files. No further DLLs are required besides the executable of the program.
 
