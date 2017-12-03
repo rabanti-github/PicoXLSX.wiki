@@ -53,7 +53,7 @@
 **A:** You are missing the assembly WindowsBase. Please look at the [requirements](https://github.com/rabanti-github/PicoXLSX/wiki) to include this assembly.
 
 **Q:** I included PicoXLSX.dll into my solution added a reference in the IDE but get the error "The type or namespace name 'PicoXLSX' could not be found (are you missing a using directive or an assembly reference?)" when I try to compile the solution. What is wrong?<br>
-**A:** The .NET version of your solution does not match with the version of the DLL. Try to change the version of your solution to the version of the DLL (currently v4.6.1). If you cannot change the version, try to use the few source files of PicoXLSX instead, respectively try to compile the library in your default .NET version. 
+**A:** The .NET version of your solution does not match with the version of the DLL. Try to change the version of your solution to the version of the DLL (currently v4.5). If you cannot change the version, try to use the few source files of PicoXLSX instead, respectively try to compile the library in your default .NET version. 
 
 **Q:** I cannot find the necessary WindowsBase.dll under "C:\Program Files\Reference Assemblies\Microsoft\Framework\v3.0". There is no such folder.<br>
 **A:** You have probably not installed Microsoft Visual Studio. Then you can use the Global Assembly Cache (GAC) of Windows. In your IDE supports selecting from the GAC, search there for the WindowsBase assembly. Otherwise look into the folder "c:\Windows\Microsoft.NET\assembly\GAC_MSIL\WindowsBase". There should be a sub-folder with the matching assembly as DLL.
