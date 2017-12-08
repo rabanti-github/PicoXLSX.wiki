@@ -18,6 +18,16 @@ PicoXLSX was created with .NET version 4.5. Newer versions like 4.6.1 are workin
 If you want to compile the documentation project (folder: Documentation; project file: shfbproj), you need also the **[Sandcastle Help File Builder (SHFB)](https://github.com/EWSoftware/SHFB)**. It is also freely available. But you don't need the documentation project to build the PicoXLSX library.
 
 # Installation
+## Using Nuget
+By package Manager (PM): 
+```sh 
+Install-Package PicoXLSX
+```
+By .NET CLI: 
+```sh 
+dotnet add package PicoXLSX
+```
+
 ## As DLL
 Simply place the PicoXLSX DLL into your .NET project and add a reference (in VS or SharpDevelop) to it. Please keep in mind that the .NET version of your solution must match with the runtime version of the PicoXLSX DLL (currently compiled with 4.5).
 ## As source files
