@@ -7,6 +7,26 @@ This is the most common constructor. You can define the filename and the name of
 The new created worksheet will be the current worksheet. To set another worksheet as current sheet, use `workbook.SetCurrentWorksheet("Sheet1");`.<br>
 
 # Adding cells
+
+## Shortener
+The quickest way to create cells is usinng the shortener object 'WS' in the current workbook:
+
+`workbook.WS.Value("Some Text");` or in case of formulas: `workbook.WS.Formula("=A2");`
+
+Additionally, a style can be added:
+
+`workbook.WS.Value(DateTime.Now, Style.BasicStyles.Bold);`
+
+Go to the next row with:
+
+`workbook.WS.Down();` or `workbook.WS.Down(3);` to move 3 cells down
+
+Go to the next column with:
+
+`workbook.WS.Right();` or `workbook.WS.Right(2);` to move 2 cells towards right
+
+## Regular Syntax
+
 `workbook.CurrentWorksheet.AddNextCell("Test");` or `workbook.CurrentWorksheet.AddNextCell(22.589);` <br>
 AddNextCell() adds values to a cell and sets the "cursor" to the next column (default) or row.<br>
 
