@@ -36,8 +36,10 @@ Defined classes are:
 * **Style.Font**: Class representing a Font entry. The Font entry is used to define text formatting
 * **StyleManager** (not in OOXML specs): Class to handle all aspects of styles since the styyling of Excel, the several aspects (e.g. fonts or fills) respectively, can become quite complicatd if managed manually
 * **Workbook**: Class representing a workbook
+* **Workbook.Shortener** (not in OOXML specs): Class to ease the use of PicoXLSX4
 * **Worksheet**: Class representing the style sheet of a workbook
 * **LowLevel** (not in OOXML specs): Class for the whole low level handling like assembling the XML files and packing
+
 
 Exceptions are (not defined in the specifications but used to handle errors):
 * **FormatException**: Class for exceptions regarding format error incidents
