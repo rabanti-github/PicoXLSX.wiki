@@ -41,7 +41,7 @@ Place all .CS files from the PicoXLSX source folder into your project. You can p
  workbook.WS.Value("Some Data");                                        // Add cell A1
  workbook.WS.Formula("=A1");                                            // Add formula to cell B1
  workbook.WS.Down();                                                    // Go to row 2
- workbook.WS.Value(DateTime.Now, Style.BasicStyles.Bold);               // Add formated value to cell A2
+ workbook.WS.Value(DateTime.Now, Style.BasicStyles.Bold);               // Add formatted value to cell A2
  workbook.Save();                                                       // Save the workbook as myWorkbook.xlsx
 ```
 
