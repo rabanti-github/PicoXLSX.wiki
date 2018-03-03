@@ -2,13 +2,13 @@
 **A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications.<br>
 
 **Q:** What is the purpose of the library?<br>
-**A:** The main purpose of PicoXLSX is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  can not carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
+**A:** The main purpose of PicoXLSX is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  cannot carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
 
 **Q:** Is there more documentation than the Wiki and the Readme?<br>
-**A:** Please see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/PicoXLSX/](https://rabanti-github.github.io/PicoXLSX/) for more deatils.<br>
+**A:** Please see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/PicoXLSX/](https://rabanti-github.github.io/PicoXLSX/) for more details.<br>
 
 **Q:** Why should anyone use this library? Excel over Interop is not that hard and other solutions are also out there.<br>
-**A:** This library was created to provide an exporter for portable programs. And these programs shall also work if there is no Excel installed or only an outdated version of Office (e.g. industrial terminals, test VMs, thin clients). In this case Interop often cannot be used. Other powerful libraries exists, yes. The benefit of PicoXLSX are the low requirements, the small physical library size and the easy usage (see demo programs). Plus, it is possible to compile the library into you program if you use the source files. No further DLLs are required besides the executable of the program.
+**A:** This library was created to provide an exporter for portable programs. And these programs shall also work if there is no Excel installed or only an outdated version of Office (e.g., industrial terminals, test VMs, thin clients). In this case, Interop often cannot be used. Other powerful libraries exist, yes. The benefit of PicoXLSX are the low requirements, the small physical library size, and the easy usage (see demo programs). Plus, it is possible to compile the library into your application if you use the source files. No further DLLs are required besides the executable of the program.
 
 **Q:** Why 'Pico'?<br>
 **A:** PicoXLSX is designed as very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions may be implemented in other, 'bigger' libraries (like 'NanoXLSX') in the future.<br>
@@ -17,7 +17,7 @@
 **A:** No, only the assembly WindowsBase is needed, if you want to compile the library by yourself. But there are no further requirements out of the box.<br>
 
 **Q:** Can PicoXLSX also read Excel files?<br>
-**A:** No, is is a write-only library. Its main purpose is to provide an easy way to export things to an Excel file.<br>
+**A:** No, it is a write-only library. Its main purpose is to provide an easy way to export things to an Excel file.<br>
 
 **Q:** Can PicoXLSX also create charts or other elements like shapes or text fields?<br>
 **A:** No, only worksheets with cell values, formatting and several other options are supported.<br>
@@ -38,18 +38,18 @@
 **A:** Windows RT systems do not support WindowsBase, respectively System.IO.Packaging at the moment. Therefore it is most likely not possible to use PicoXLSX on these platforms. Mono may work with minor changes since System.IO.Packaging seems to be implemented.<br>
 
 **Q:** Is it possible to use the standard Excel formulas?<br>
-**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or more easy yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
+**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
 
 **Q:** What is the easiest way to use PicoXLSX?<br>
 **A:** You can use the precompiled library (PicoXLSX.dll) and add it to your project as reference. Or you can simply copy all classes from PicoXLSX to your project. You must additionally just reference the assembly WindowsBase. You will find this assembly most likely in the assembly browser of your IDE. Otherwise search after WindowsBase.dll on your computer.<br>
 
-**Q:** There is an error (unsupported) concerning the documentation project, when I clone the solution into a IDE. What is wrong?<br>
+**Q:** There is an error (unsupported) concerning the documentation project, when I clone the solution into an IDE. What is wrong?<br>
 **A:** You are missing the [Sandcastle Help File Builder (SHFB)](https://github.com/EWSoftware/SHFB). This Visual Studio package is needed to compile the documentation project of PicoXLSX. Install SHFB to get rid of this error or simply exclude the documentation project if you don't need a documentation project. Alternatively, you can compile the documentation with the SHFB standalone application.<br>
 
 **Q:** I try to open the Solution in Visual Studio / SharpDevelop. But I get only the message that the project was created with a newer version of the IDE. What can be done?<br>
 **A:** PicoXLSX was created with Visual Studio 2012. If you use 2010 or an older version of SharpDevelop you can create a new solution in your IDE and copy just the .CS files from the PicoXLSX solution into the new project. As long as the .NET version is sufficient to compile PicoXLSX, your newly created solution should work.
 
-**Q:** When I include the classes of PicoXLSX into my project, many errors are emerging. The reference System.IO.Packaging seems also not to be valid. What is wrong?<br>
+**Q:** When I include the classes of PicoXLSX into my project, many errors are emerging. The reference System.IO.Packaging also seems not to be valid. What is wrong?<br>
 **A:** You are missing the assembly WindowsBase. Please look at the [requirements](https://github.com/rabanti-github/PicoXLSX/wiki) to include this assembly.
 
 **Q:** I included PicoXLSX.dll into my solution added a reference in the IDE but get the error "The type or namespace name 'PicoXLSX' could not be found (are you missing a using directive or an assembly reference?)" when I try to compile the solution. What is wrong?<br>
