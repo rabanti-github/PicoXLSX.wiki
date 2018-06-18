@@ -1,5 +1,5 @@
 **Q:** Is PicoXLSX free?<br>
-**A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications.<br>
+**A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications. There is also no Pro-version. You get all the features for free.<br>
 
 **Q:** What is the purpose of the library?<br>
 **A:** The main purpose of PicoXLSX is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  cannot carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
@@ -23,10 +23,10 @@
 **A:** No, only worksheets with cell values, formatting and several other options are supported.<br>
 
 **Q:** Which data types are supported for the cells?<br>
-**A:** Strings (text), numeric types (integer, long, double, float), boolean, DateTime and formulas as strings.<br>
+**A:** Strings (text), numeric types (integer, long, double, float, byte, sbyte, decimal, uint, ulong, short and ushort), boolean, DateTime and formulas as strings.<br>
 
 **Q:** Can cells be formatted?<br>
-**A:** Yes. Styling is supported but not fully tested yet. But basic styles like bold text, cell borders, text alignment, number formats and background colors are implemented and tested.<br>
+**A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment.<br>
 
 **Q:** Are Unicode characters as cell value supported?<br>
 **A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters.<br>
@@ -41,7 +41,7 @@
 **A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
 
 **Q:** What is the easiest way to use PicoXLSX?<br>
-**A:** You can use the precompiled library (PicoXLSX.dll) and add it to your project as reference. Or you can simply copy all classes from PicoXLSX to your project. You must additionally just reference the assembly WindowsBase. You will find this assembly most likely in the assembly browser of your IDE. Otherwise search after WindowsBase.dll on your computer.<br>
+**A:** The easiest way is to use NuGet. Simply add PicoXLSX as package to your project. <strike>You can use the precompiled library (PicoXLSX.dll) and add it to your project as reference. Or you can simply copy all classes from PicoXLSX to your project. You must additionally just reference the assembly WindowsBase. You will find this assembly most likely in the assembly browser of your IDE. Otherwise search after WindowsBase.dll on your computer.</strike><br>
 
 **Q:** There is an error (unsupported) concerning the documentation project, when I clone the solution into an IDE. What is wrong?<br>
 **A:** You are missing the [Sandcastle Help File Builder (SHFB)](https://github.com/EWSoftware/SHFB). This Visual Studio package is needed to compile the documentation project of PicoXLSX. Install SHFB to get rid of this error or simply exclude the documentation project if you don't need a documentation project. Alternatively, you can compile the documentation with the SHFB standalone application.<br>
