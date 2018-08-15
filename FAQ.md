@@ -29,7 +29,7 @@
 **A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment.<br>
 
 **Q:** Are Unicode characters as cell value supported?<br>
-**A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters.<br>
+**A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters, as well as special characters from German and French.<br>
 
 **Q:** Is it possible to create more than one worksheet in one workbook?<br>
 **A:** Yes, there is no limitation, except the memory of your system, respectively limitations by programs like Excel.<br>
@@ -38,7 +38,7 @@
 **A:** Windows RT systems do not support WindowsBase, respectively System.IO.Packaging at the moment. Therefore it is most likely not possible to use PicoXLSX on these platforms. Mono may work with minor changes since System.IO.Packaging seems to be implemented.<br>
 
 **Q:** Is it possible to use the standard Excel formulas?<br>
-**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
+**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file or using a tool like [Media-Extractor](https://github.com/rabanti-github/Media-Extractor). Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
 
 **Q:** What is the easiest way to use PicoXLSX?<br>
 **A:** The easiest way is to use NuGet. Simply add PicoXLSX as package to your project. <strike>You can use the precompiled library (PicoXLSX.dll) and add it to your project as reference. Or you can simply copy all classes from PicoXLSX to your project. You must additionally just reference the assembly WindowsBase. You will find this assembly most likely in the assembly browser of your IDE. Otherwise search after WindowsBase.dll on your computer.</strike><br>
@@ -47,7 +47,7 @@
 **A:** You are missing the [Sandcastle Help File Builder (SHFB)](https://github.com/EWSoftware/SHFB). This Visual Studio package is needed to compile the documentation project of PicoXLSX. Install SHFB to get rid of this error or simply exclude the documentation project if you don't need a documentation project. Alternatively, you can compile the documentation with the SHFB standalone application.<br>
 
 **Q:** I try to open the Solution in Visual Studio / SharpDevelop. But I get only the message that the project was created with a newer version of the IDE. What can be done?<br>
-**A:** PicoXLSX was created with Visual Studio 2012. If you use 2010 or an older version of SharpDevelop you can create a new solution in your IDE and copy just the .CS files from the PicoXLSX solution into the new project. As long as the .NET version is sufficient to compile PicoXLSX, your newly created solution should work.
+**A:** PicoXLSX was originally created with Visual Studio 2012. If you use 2010 or an older version of SharpDevelop you can create a new solution in your IDE and copy just the .CS files from the PicoXLSX solution into the new project. As long as the .NET version is sufficient to compile PicoXLSX, your newly created solution should work.
 
 **Q:** When I include the classes of PicoXLSX into my project, many errors are emerging. The reference System.IO.Packaging also seems not to be valid. What is wrong?<br>
 **A:** You are missing the assembly WindowsBase. Please look at the [requirements](https://github.com/rabanti-github/PicoXLSX/wiki) to include this assembly.
