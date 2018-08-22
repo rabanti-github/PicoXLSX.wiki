@@ -26,13 +26,13 @@
 **A:** Strings (text), numeric types (integer, long, double, float, byte, sbyte, decimal, uint, ulong, short and ushort), boolean, DateTime and formulas as strings.<br>
 
 **Q:** Can cells be formatted?<br>
-**A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment.<br>
+**A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment. Appending style information (.Append(...)) can help to manage complex styles easier.<br>
 
-**Q:** Are Unicode characters as cell value supported?<br>
+**Q:** Are Unicode characters supported as cell value?<br>
 **A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters, as well as special characters from German and French.<br>
 
 **Q:** Is it possible to create more than one worksheet in one workbook?<br>
-**A:** Yes, there is no limitation, except the memory of your system, respectively limitations by programs like Excel.<br>
+**A:** Yes, there is no limitation, except the memory of your system, respectively limitations by programs like Excel. Keep also in mind that there are other limitations of Excel, like a maximum row number of 1048576 and a maximum column number of 16384.<br>
 
 **Q:** Can PicoXLSX also be used for Windows RT, Windows Phone or Mono?<br>
 **A:** Windows RT systems do not support WindowsBase, respectively System.IO.Packaging at the moment. Therefore it is most likely not possible to use PicoXLSX on these platforms. Mono may work with minor changes since System.IO.Packaging seems to be implemented.<br>
