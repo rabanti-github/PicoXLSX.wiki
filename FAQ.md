@@ -2,7 +2,7 @@
 **A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications. There is also no Pro-version. You get all the features for free.<br>
 
 **Q:** What is the purpose of the library?<br>
-**A:** The main purpose of PicoXLSX is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  cannot carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
+**A:** The main purpose of PicoXLSX is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV cannot carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
 
 **Q:** Is there more documentation than the Wiki and the Readme?<br>
 **A:** Please see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/PicoXLSX/](https://rabanti-github.github.io/PicoXLSX/) for more details.<br>
@@ -56,4 +56,4 @@
 **A:** The .NET version of your solution does not match with the version of the DLL. Try to change the version of your solution to the version of the DLL (currently v4.5). If you cannot change the version, try to use the few source files of PicoXLSX instead, respectively try to compile the library in your default .NET version. 
 
 **Q:** I cannot find the necessary WindowsBase.dll under "C:\Program Files\Reference Assemblies\Microsoft\Framework\v3.0". There is no such folder.<br>
-**A:** You have probably not installed Microsoft Visual Studio. Then you can use the Global Assembly Cache (GAC) of Windows. In your IDE supports selecting from the GAC, search there for the WindowsBase assembly. Otherwise look into the folder "c:\Windows\Microsoft.NET\assembly\GAC_MSIL\WindowsBase". There should be a sub-folder with the matching assembly as DLL.
+**A:** You have probably not installed Microsoft Visual Studio. Then you can use the Global Assembly Cache (GAC) of Windows. If your IDE supports selecting from the GAC, search there for the WindowsBase assembly. Otherwise look into the folder "c:\Windows\Microsoft.NET\assembly\GAC_MSIL\WindowsBase". There should be a sub-folder with the matching assembly as DLL.
