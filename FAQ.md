@@ -17,7 +17,7 @@
 **A:** No, only the assembly WindowsBase is needed, if you want to compile the library by yourself. But there are no further requirements out of the box.<br>
 
 **Q:** Can PicoXLSX also read Excel files?<br>
-**A:** No, it is a write-only library. Its main purpose is to provide an easy way to export things to an Excel file.<br>
+**A:** No, it is a write-only library. Its main purpose is to provide an easy way to export things to an Excel file. Have a look at the successor porject [NanoXLSX](https://github.com/rabanti-github/NanoXLSX) for basic reader support<br>
 
 **Q:** Can PicoXLSX also create charts or other elements like shapes or text fields?<br>
 **A:** No, only worksheets with cell values, formatting and several other options are supported.<br>
@@ -34,8 +34,8 @@
 **Q:** Is it possible to create more than one worksheet in one workbook?<br>
 **A:** Yes, there is no limitation, except the memory of your system, respectively limitations by programs like Excel. Keep also in mind that there are other limitations of Excel, like a maximum row number of 1048576 and a maximum column number of 16384.<br>
 
-**Q:** Can PicoXLSX also be used for Windows RT, Windows Phone or Mono?<br>
-**A:** Windows RT systems do not support WindowsBase, respectively System.IO.Packaging at the moment. Therefore it is most likely not possible to use PicoXLSX on these platforms. Mono may work with minor changes since System.IO.Packaging seems to be implemented.<br>
+**Q:** Can PicoXLSX also be used for Windows RT, Windows Phone, .NET Core or Mono?<br>
+**A:** Windows RT systems do not support WindowsBase, respectively System.IO.Packaging at the moment. Therefore it is most likely not possible to use PicoXLSX on these platforms. Mono may work with minor changes since System.IO.Packaging seems to be implemented. .NET Core has has also no WindowsBase but could be ported quite easily, similar to the co-project [PicoXLSX4j](https://github.com/rabanti-github/PicoXLSX4j), which was implemented with a OS-agnostic packer. A implementation of .NET Core is planned though.<br>
 
 **Q:** Is it possible to use the standard Excel formulas?<br>
 **A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file or using a tool like [Media-Extractor](https://github.com/rabanti-github/Media-Extractor). Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
@@ -46,7 +46,7 @@
 **Q:** There is an error (unsupported) concerning the documentation project, when I clone the solution into an IDE. What is wrong?<br>
 **A:** You are missing the [Sandcastle Help File Builder (SHFB)](https://github.com/EWSoftware/SHFB). This Visual Studio package is needed to compile the documentation project of PicoXLSX. Install SHFB to get rid of this error or simply exclude the documentation project if you don't need a documentation project. Alternatively, you can compile the documentation with the SHFB standalone application.<br>
 
-**Q:** I try to open the Solution in Visual Studio / SharpDevelop. But I get only the message that the project was created with a newer version of the IDE. What can be done?<br>
+**Q:** I try to open the Solution in Visual Studio / my IDE of choice. But I get only the message that the project was created with a newer version of the IDE. What can be done?<br>
 **A:** PicoXLSX was originally created with Visual Studio 2012. If you use 2010 or an older version of SharpDevelop you can create a new solution in your IDE and copy just the .CS files from the PicoXLSX solution into the new project. As long as the .NET version is sufficient to compile PicoXLSX, your newly created solution should work.
 
 **Q:** When I include the classes of PicoXLSX into my project, many errors are emerging. The reference System.IO.Packaging also seems not to be valid. What is wrong?<br>
