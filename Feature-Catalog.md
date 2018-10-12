@@ -1,4 +1,4 @@
-PicoXLSX covers currently the following features of Excel:
+PicoXLSX covers currently the following **features of Excel**:
 
 | Feature | Notes / Limitations |
 | --- | --- |
@@ -13,7 +13,7 @@ PicoXLSX covers currently the following features of Excel:
 | Hiding of rows | |
 | Hiding of columns| |
 | Definition of column width | Range from 0 to 255 units |
-| Definition of row height | Range from 0 to 409.5 Units |
+| Definition of row height | Range from 0 to 409.5 units |
 | Protection of worksheets | Full support of all possible protection states (e.g. only prevent formatting of cells)
 | Password protection of worksheets ||
 | Protection of workbooks | Protection of window and structure |
@@ -27,7 +27,7 @@ PicoXLSX covers currently the following features of Excel:
 | Support of Meta-data | E.g. Author, CreationDate or Organization |
 
 
-Important utility functions are:
+Important **utility functions** are:
 
 | Feature | Notes / Limitations |
 | --- | --- |
