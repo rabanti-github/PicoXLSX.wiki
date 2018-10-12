@@ -31,6 +31,7 @@ Important **utility functions** are:
 
 | Feature | Notes / Limitations |
 | --- | --- |
+| Automatic jump to the next row or colum after inserting a value or formula | Default is column-to-column |
 | Save workbook as file or stream | |
 | Save and SaveAs function |
 | Save workbook asynchronous | Available for file and stream |
