@@ -11,7 +11,7 @@
 **A:** This library was created to provide an exporter for portable programs. These programs should also work if there is no Excel installed or only an outdated version of Office (e.g., industrial terminals, test VMs, thin clients). In this case, Interop is unreliable or does not work at all. Other powerful libraries exist, yes. The benefits of PicoXLSX are the low requirements, the small physical library size, and the easy usage (see demo programs). Plus, it is possible to compile the library into your application if you use the source files. No further DLLs are required besides the executable of the program. Although there are other libraries with a small footprint as well, PicoXLSX provides a big variety of functions like styling, worksheet protection, meta data or formula support, and does not require the OOXML SDK.
 
 **Q:** Why 'Pico'?<br>
-**A:** PicoXLSX is designed as very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions may be implemented in other, 'bigger' libraries (like 'NanoXLSX') in the future.<br>
+**A:** PicoXLSX is designed as very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions are <strike>may be</strike> implemented in other, 'bigger' libraries (like [NanoXLSX](https://github.com/rabanti-github/NanoXLSX4j)) <strike>in the future</strike>.<br>
 
 **Q:** Does PicoXLSX need an installation of Excel or other libraries to create XLSX files?<br>
 **A:** No, only the assembly WindowsBase is needed, if you want to compile the library by yourself. But there are no further requirements out of the box.<br>
