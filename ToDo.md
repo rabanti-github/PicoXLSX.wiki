@@ -1,7 +1,7 @@
 * Better documentation (Wiki) &rarr; <b>[API-Documentation](https://rabanti-github.github.io/PicoXLSX/)</b> provided.<br>
-* Test in other .NET versions
+* <strike>Test in other .NET versions</strike>
 * <strike>Upgrade to .NET 4.6 (currently 4.5; just a formal change as already running on 4.6 platform)</strike> (OK, v1.5.0)
-* Further testing of styling
+* <strike>Further testing of styling</strike> (See NanoXLSX)
 * Spell checking (code documentation and string outputs of code)
 * <strike>Implementation of SharedStrings table to reduce the size of generated excel files</strike> (OK, v1.5.0)
 * Adding more features like:
