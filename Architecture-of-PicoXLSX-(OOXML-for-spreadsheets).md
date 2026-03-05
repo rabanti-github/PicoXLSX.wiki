@@ -23,5 +23,5 @@ There are a lot of optional files that defines several aspects of an XLSX file, 
 - Definition of theming
 - Definition of charts
 - Embedded media files / images
-- Embedded scripts (n case of XLSM)
+- Embedded scripts / macros (in case of XLSM)
 - Embedded binary files for printer configuration
