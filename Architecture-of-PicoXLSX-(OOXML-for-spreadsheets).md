@@ -19,31 +19,9 @@ The mandatory files for a valid XLSX file are:
 * **app.xml** (in folder \docProps): This file defines application specific meta-data. This file is only mandatory if meta-data is used.
 * **core.xml** (in folder \docProps): This file defines document specific meta-data like keywords, creator or creation date/time. This file defines application specific meta-data. This file is only mandatory if meta-data is used.
 
-# Link between PicoXLSX and the OOXML standard
-PicoXLSX uses the nomenclature of OOXML (most times) and defines classes based on the entities of OOXML.<br>
-Defined classes are:
-* **Cell**: Class representing a cell of a worksheet
-* **Cell.Address**: Class representing a cell address (e.g. "A20")
-* **Cell.Range**: Class representing a cell range (e.g. "C2:R150")
-* **Cell.BasicFormulas** (not in OOXML specs): Factory class for the most important Excel formulas (min, max, round, ceil, floor, median, average, sum and vlookup) 
-* **Column**: Class representing a column of a worksheet
-* **Metadata** (not in OOXML specs): Class representing the meta data of a workbook
-* **Style**: Class representing a Style with sub classes within a style sheet. An instance of this class is only a container for the different sub-classes. These sub-classes contain the actual styling information.
-* **Style.BasicStyles** (not in OOXML specs): Factory class with the most important predefined styles
-* **Style.Border**: Class representing a Border entry. The Border entry is used to define frames and cell borders
-* **Style.CellXf**: Class representing an XF entry. The XF entry is used to make reference to other style instances like Border or Fill and for the positioning of the cell content
-* **Style.Fill**: Class representing a Fill (background) entry. The Fill entry is used to define background colors and fill patterns
-* **Style.Font**: Class representing a Font entry. The Font entry is used to define text formatting
-* **StyleManager** (not in OOXML specs): Class to handle all aspects of styles. Since the styling of Excel, the several aspects (e.g. fonts or fills) respectively, can become quite complicated, the class manages the styles and their subsets automatically.
-* **Workbook**: Class representing a workbook
-* **Workbook.Shortener** (not in OOXML specs): Class to ease the use of PicoXLSX4
-* **Worksheet**: Class representing the style sheet of a workbook
-* **LowLevel** (not in OOXML specs): Class for the whole low level handling like assembling the XML files and packing
-
-
-Exceptions are (not defined in the specifications but used to handle errors):
-* **FormatException**: Class for exceptions regarding format error incidents
-* **IOException**: Class for exceptions regarding stream or save error incidents
-* **RangeException**: Class for exceptions regarding out-of-range incidents
-* **StyleException**: Class for exceptions regarding styles
-* **WorksheetException**: Class for exceptions regarding worksheets
+There are a lot of optional files that defines several aspects of an XLSX file, like:
+- Definition of theming
+- Definition of charts
+- Embedded media files / images
+- Embedded scripts (n case of XLSM)
+- Embedded binary files for printer configuration
