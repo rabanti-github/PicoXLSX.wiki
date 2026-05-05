@@ -1,59 +1,50 @@
 **Q:** Is PicoXLSX free?<br>
-**A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications. There is also no Pro-version. You get all the features for free.<br>
+**A:** Yes, it (base is NanoXLSX, and any module of it) is absolutely free under the MIT license. You can use the library also for commercial applications. There is also no Pro-version. You get all the features for free.<br>
 
 **Q:** What is the purpose of the library?<br>
-**A:** The main purpose of PicoXLSX is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV cannot carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
+**A:** The main purpose of PicoXLSX is to export data from your application to Excel files. Spreadsheet exports are often a requirement in many applications. But plain text or CSV cannot carry formatting, formulas or more than one worksheet. The library provides an easy data export. When it comes to imports, the successor library NanoXLSX provides an easy way of reading spreadsheet data from a Excel file without the necessity of converting the file to CSV or other text formats. **Pro tip**: You can upgrade PicoXLSX to NanoXLSX (support of reading XLSX files), simply by adding the NuGet Dependency `NanoXLSX.Reader`.<br>
 
 **Q:** Is there more documentation than the Wiki and the Readme?<br>
-**A:** Please see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/PicoXLSX/](https://rabanti-github.github.io/PicoXLSX/) for more details.<br>
+**A:** Please see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/PicoXLSX/](https://rabanti-github.github.io/PicoXLSX/) or [https://rabanti-github.github.io/NanoXLSX/](https://rabanti-github.github.io/NanoXLSX/) (full scope) for more details. You may also find many hints in the unit test projects if NanoXLSX or in the [Demo repository](https://github.com/rabanti-github/NanoXLSX.Demo).<br>
 
-**Q:** Why should anyone use this library? Excel over Interop is not that hard and other solutions are also out there.<br>
-**A:** This library was created to provide an exporter for portable programs. These programs should also work if there is no Excel installed or only an outdated version of Office (e.g., industrial terminals, test VMs, thin clients). In this case, Interop is unreliable or does not work at all. Other powerful libraries exist, yes. The benefits of PicoXLSX are the low requirements, the small physical library size, and the easy usage (see demo programs). Plus, it is possible to compile the library into your application if you use the source files. No further DLLs are required besides the executable of the program. Although there are other libraries with a small footprint as well, PicoXLSX provides a big variety of functions like styling, worksheet protection, meta data or formula support, and does not require the OOXML SDK.
+**Q:** Why should anyone use this library? Excel over Interop is not that hard and other libraries are also out there.<br>
+**A:** This library was created to provide mainly an exporter for portable programs. These programs should also work if there is no Excel installed or only an outdated version of Office (e.g., industrial terminals, test VMs, thin clients). In this case, Interop is unreliable or does not work at all. Other powerful libraries exist, yes. The benefits of PicoXLSX are the low requirements and the easy usage (see demo programs). No additional DLLs/assemblies or 3rd party libraries are required to run PicoXLSX, except some extremely common dependencies. Although there are other libraries with a small footprint as well, NanoXLSX provides a big variety of functions like styling, worksheet protection, meta data , formula support or retrieval of existing XLSX files, and does not require the OOXML SDK.
 
 **Q:** Why 'Pico'?<br>
-**A:** PicoXLSX is designed as very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions are <strike>may be</strike> implemented in other, 'bigger' libraries (like [NanoXLSX](https://github.com/rabanti-github/NanoXLSX4j)) <strike>in the future</strike>.<br>
+**A:** PicoXLSX is designed as very small library. There are also currently some limitations like the lack of diagrams or no support of macros. It is intended as a library as small and simple as possible. Of course, the library increased its footprint over the years, but the modularization, introduced in v4.0.0 (NanoXLSX v3.0.0) helped a lot to keep track of the library.<br>
 
 **Q:** Does PicoXLSX need an installation of Excel or other libraries to create XLSX files?<br>
-**A:** No, only the assembly WindowsBase is needed, if you want to compile the library by yourself. But there are no further requirements out of the box. The goal of future development is to remove the requirement of WindowsBase, to be full portable.<br>
+**A:** No, only the following assemblies are necessary to compile the library by yourself: WindowsBase to write files and System.IO.Compression to read files are necessary in .NET4.5 (or higher; newer versions like .NET6 may not require it anymore), respectively System.IO.Compression for .NET Standard. Usually NuGet will resolve everything for you.<br>
 
 **Q:** Can PicoXLSX also read Excel files?<br>
-**A:** No, it is a write-only library. Its main purpose is to provide an easy way to export things to an Excel file. Have a look at the successor porject [NanoXLSX](https://github.com/rabanti-github/NanoXLSX) for basic reader support<br>
+**A:** Not in the default configuration. But when you install the NuGet dependency `NanoXLSX.Reader`, you have foll reading support. However, this ability is limited to a certain scope. You can only read what you can write with PicoXLSX / NanoXLSX.<br>
 
 **Q:** Can PicoXLSX also create charts or other elements like shapes or text fields?<br>
-**A:** No, only worksheets with cell values, formatting and several other options are supported.<br>
+**A:** No, only worksheets with cell values (spreadsheets), formatting and several other options are supported. Support of these features may be provided in the future by plug-ins.<br>
 
 **Q:** Which data types are supported for the cells?<br>
-**A:** Strings (text), numeric types (integer, long, double, float, byte, sbyte, decimal, uint, ulong, short and ushort), boolean, DateTime, TimeSpan and formulas as strings.<br>
+**A:** Strings (text), numeric types (integer, long, double, float, byte, sbyte, decimal, uint, ulong, short and ushort), boolean, DateTime, TimeSpan and formulas as strings. When Excel files are loaded, numeric values are represented as doubles, since an Excel file does not contain data about the actual numeric data type.<br>
 
-**Q:** Can cells be formatted?<br>
+**Q:** Can cells be formatted, when writing Excel files?<br>
 **A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment. Appending style information (.Append(...)) can help to manage complex styles easier.<br>
 
-**Q:** Are Unicode characters supported as cell value?<br>
-**A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters, as well as special characters from German and French.<br>
+**Q:** Are Unicode characters supported as cell value, when writing Excel files?<br>
+**A:** Yes, the library supports UTF-8 and was tested with Japanese, Chinese, Cyrilic, Arabic, Hebrew, Greek, Hindi and Korean characters, as well as diacritics from German and French. Reading of UTF-8 should be also no problem.<br>
 
 **Q:** Is it possible to create more than one worksheet in one workbook?<br>
 **A:** Yes, there is no limitation, except the memory of your system, respectively limitations by programs like Excel. Keep also in mind that there are other limitations of Excel, like a maximum row number of 1048576 and a maximum column number of 16384.<br>
 
-**Q:** Can PicoXLSX also be used for Windows RT, Windows Phone, .NET Core or Mono?<br>
-**A:** Windows RT systems do not support WindowsBase, respectively System.IO.Packaging at the moment. Therefore it is most likely not possible to use PicoXLSX on these platforms. Mono may work with minor changes since System.IO.Packaging seems to be implemented. .NET Core has has also no WindowsBase but could be ported quite easily, similar to the co-project [PicoXLSX4j](https://github.com/rabanti-github/PicoXLSX4j), which was implemented with a OS-agnostic packer. A implementation of .NET Core, .NET Standard respectively, is planned though.<br>
+**Q:** Can PicoXLSX also be used with Mono or other platform specific .NET implementations?<br>
+**A:** Technically, this should work, since .NET Standard covers (currently) Mono 4.6, 5.4 and 6.4. Other implementations like .NET MAUI may also work, but are not tested yet. You may have a look into the Frameworks section on the [NuGet page](https://www.nuget.org/packages/PicoXLSX#supportedframeworks-body-tab). There are all compatible target frameworks listed.<br>
 
 **Q:** Is it possible to use the standard Excel formulas?<br>
-**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file or using a tool like [Media-Extractor](https://github.com/rabanti-github/Media-Extractor). Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
+**A:** No, unfortunately another syntax is used in OOXML. For example, the Excel function `FLOOR` is stored internally in OOXML as `ROUNDDOWN`. The syntax can be looked up in the OOXML documentation or easier yet, when opening an Excel file with the desired formula as ZIP file or using a tool like [Media-Extractor](https://github.com/rabanti-github/Media-Extractor). Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
 
 **Q:** What is the easiest way to use PicoXLSX?<br>
-**A:** The easiest way is to use NuGet. Simply add PicoXLSX as package to your project. <strike>You can use the precompiled library (PicoXLSX.dll) and add it to your project as reference. Or you can simply copy all classes from PicoXLSX to your project. You must additionally just reference the assembly WindowsBase. You will find this assembly most likely in the assembly browser of your IDE. Otherwise search after WindowsBase.dll on your computer.</strike><br>
+**A:** The easiest way is to use NuGet. Simply add `PicoXLSX` (meta package) as dependency to your project. **Pro tip**: Use `NanoXLSX` as dependency and you get reader support for free :-).<br>
 
-**Q:** There is an error (unsupported) concerning the documentation project, when I clone the solution into an IDE. What is wrong?<br>
-**A:** You are missing the [Sandcastle Help File Builder (SHFB)](https://github.com/EWSoftware/SHFB). This Visual Studio package is needed to compile the documentation project of PicoXLSX. Install SHFB to get rid of this error or simply exclude the documentation project if you don't need a documentation project. Alternatively, you can compile the documentation with the SHFB standalone application.<br>
+**Q:** I try to open the Solution in Visual Studio. But I get only the message that the project was created with a newer version of the IDE. What can be done?<br>
+**A:** PicoXLSX was originally created with Visual Studio 2017 and is currently maintained on version 2022. If you use 2015 or an older version you can create a new solution in your IDE and copy just the .CS files from the PicoXLSX solution into the new project. As long as the .NET version is sufficient to compile PicoXLSX, your newly created solution should work. Keep in Mind that the actual code is maintained in the repository NanoXLSX.
 
-**Q:** I try to open the Solution in Visual Studio / my IDE of choice. But I get only the message that the project was created with a newer version of the IDE. What can be done?<br>
-**A:** PicoXLSX was originally created with Visual Studio 2012 and later ported to 2017. If you use an older VS version or another Editor, you can create a new solution in your IDE and copy just the .CS files from the PicoXLSX solution into the new project. As long as the .NET version is sufficient to compile PicoXLSX, your newly created solution should work.
-
-**Q:** When I include the classes of PicoXLSX into my project, many errors are emerging. The reference System.IO.Packaging also seems not to be valid. What is wrong?<br>
-**A:** You are missing the assembly WindowsBase. Please look at the [requirements](https://github.com/rabanti-github/PicoXLSX/wiki) to include this assembly.
-
-**Q:** I included PicoXLSX.dll into my solution added a reference in the IDE but get the error "The type or namespace name 'PicoXLSX' could not be found (are you missing a using directive or an assembly reference?)" when I try to compile the solution. What is wrong?<br>
-**A:** The .NET version of your solution does not match with the version of the DLL. Try to change the version of your solution to the version of the DLL (currently v4.5). If you cannot change the version, try to use the few source files of PicoXLSX instead, respectively try to compile the library in your default .NET version. 
-
-**Q:** I cannot find the necessary WindowsBase.dll under "C:\Program Files\Reference Assemblies\Microsoft\Framework\v3.0". There is no such folder.<br>
-**A:** You have probably not installed Microsoft Visual Studio. Then you can use the Global Assembly Cache (GAC) of Windows. If your IDE supports selecting from the GAC, search there for the WindowsBase assembly. Otherwise look into the folder "c:\Windows\Microsoft.NET\assembly\GAC_MSIL\WindowsBase". There should be a sub-folder with the matching assembly as DLL.
+**Q:** When I include the classes of PicoXLSX (NanoXLSX) into my project, many errors are emerging. The reference System.IO.Packaging also seems not to be valid. What is wrong?<br>
+**A:** Since PicoXLSX v4.0.0 (NanoXLSX v3.0.0), adding the source to your project can be a bit complicated. If you still want it - instead of NuGet - consider using .NET Standard 2.0 as framework. This will make things easier, in contrast to .Net4.5 or higher.
